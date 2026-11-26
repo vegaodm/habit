@@ -210,7 +210,7 @@
 
     <details>
       <summary>How do I restore from a backup?</summary>
-      <p>Open <strong>Settings</strong> at the bottom of the Home screen, then tap <strong>Import Data</strong> in the <strong>Data</strong> section and select your <code>.sqlite</code> backup. A confirmation will warn you that importing overwrites all existing data. After confirming, reminders are rescheduled automatically.</p>
+      <p>Open <strong>Settings</strong> at the bottom of the Home screen, then tap <strong>Import Data</strong> in the <strong>Data</strong> section and select your <code>.sqlite</code> backup. A confirmation will warn you that importing overwrites all existing data. The file is checked before it replaces anything: a backup from a newer version of the app, or one that is not a HabitsLog database, is refused with an error. A safety copy of what you have now is kept while the import runs and is restored if it fails, so a failed import cannot leave you with half a database. After confirming, reminders are rescheduled automatically.</p>
     </details>
 
     <details>
@@ -374,7 +374,7 @@
 
     <details>
       <summary>¿Cómo restauro una copia de seguridad?</summary>
-      <p>Abra <strong>Ajustes</strong> en la parte inferior de la pantalla de inicio, toque <strong>Importar datos</strong> en la sección <strong>Datos</strong> y a continuación seleccione su copia de seguridad <code>.sqlite</code>. Una confirmación le advertirá que la importación sobrescribe todos los datos existentes. Tras confirmar, los recordatorios se reprograman automáticamente.</p>
+      <p>Abra <strong>Ajustes</strong> en la parte inferior de la pantalla de inicio, toque <strong>Importar datos</strong> en la sección <strong>Datos</strong> y a continuación seleccione su copia de seguridad <code>.sqlite</code>. Una confirmación le advertirá que la importación sobrescribe todos los datos existentes. El archivo se comprueba antes de reemplazar nada: una copia de una versión más reciente de la app, o que no sea una base de datos de HabitsLog, se rechaza con un error. Mientras dura la importación se guarda una copia de seguridad de sus datos actuales, que se restaura si algo falla, así que una importación fallida no puede dejarle con media base de datos. Tras confirmar, los recordatorios se reprograman automáticamente.</p>
     </details>
 
     <details>
@@ -538,7 +538,7 @@
 
     <details>
       <summary>バックアップから復元するにはどうすればよいですか?</summary>
-      <p>ホーム画面下部の<strong>設定</strong>を開き、<strong>データ</strong>セクションの<strong>データを読み込む</strong>をタップして、<code>.sqlite</code>形式のバックアップファイルを選択します。確認画面で、インポートにより既存のデータがすべて上書きされることを警告します。確認後、リマインダーは自動的に再スケジュールされます。</p>
+      <p>ホーム画面下部の<strong>設定</strong>を開き、<strong>データ</strong>セクションの<strong>データを読み込む</strong>をタップして、<code>.sqlite</code>形式のバックアップファイルを選択します。確認画面で、インポートにより既存のデータがすべて上書きされることを警告します。ファイルは置き換える前に検証され、より新しいバージョンのアプリのバックアップや HabitsLog のデータベースでないものはエラーとして拒否されます。読み込み中は現在のデータの控えが保存され、失敗した場合はそれが復元されるため、失敗しても中途半端な状態にはなりません。確認後、リマインダーは自動的に再スケジュールされます。</p>
     </details>
 
     <details>
@@ -702,7 +702,7 @@
 
     <details>
       <summary>如何从备份恢复？</summary>
-      <p>打开主屏幕底部的<strong>设置</strong>，点击<strong>数据</strong>分区中的<strong>导入数据</strong>，然后选择您的 <code>.sqlite</code> 备份文件。确认对话框会提示您：导入将覆盖所有现有数据。确认后，提醒会自动重新排程。</p>
+      <p>打开主屏幕底部的<strong>设置</strong>，点击<strong>数据</strong>分区中的<strong>导入数据</strong>，然后选择您的 <code>.sqlite</code> 备份文件。确认对话框会提示您：导入将覆盖所有现有数据。文件在替换任何东西之前会先校验：来自更新版本 App 的备份、或不是 HabitsLog 数据库的文件，会被拒绝并报错。导入过程中会保留当前数据的安全副本，失败时自动还原，因此导入失败不会只留下一半数据。确认后，提醒会自动重新排程。</p>
     </details>
 
     <details>
@@ -866,7 +866,7 @@
 
     <details>
       <summary>백업에서 어떻게 복원하나요?</summary>
-      <p>홈 화면 하단의 <strong>설정</strong>을 열고 <strong>데이터</strong> 섹션의 <strong>데이터 가져오기</strong>를 탭한 다음 <code>.sqlite</code> 백업 파일을 선택합니다. 확인 화면에서 가져오기가 기존 데이터 전체를 덮어쓴다는 경고가 표시됩니다. 확인하면 알림이 자동으로 다시 예약됩니다.</p>
+      <p>홈 화면 하단의 <strong>설정</strong>을 열고 <strong>데이터</strong> 섹션의 <strong>데이터 가져오기</strong>를 탭한 다음 <code>.sqlite</code> 백업 파일을 선택합니다. 확인 화면에서 가져오기가 기존 데이터 전체를 덮어쓴다는 경고가 표시됩니다. 파일은 기존 데이터를 대체하기 전에 검사되며, 더 새로운 버전의 백업이거나 HabitsLog 데이터베이스가 아니면 오류로 거부됩니다. 가져오는 동안 현재 데이터의 안전한 사본이 보관되고 실패하면 복원되므로, 실패해도 데이터가 반쯤만 남지 않습니다. 확인하면 알림이 자동으로 다시 예약됩니다.</p>
     </details>
 
     <details>
@@ -1030,7 +1030,7 @@
 
     <details>
       <summary>Wie stelle ich aus einem Backup wieder her?</summary>
-      <p>Öffnen Sie unten auf dem Home-Bildschirm die <strong>Einstellungen</strong>, tippen Sie im Bereich <strong>Daten</strong> auf <strong>Daten importieren</strong> und wählen Sie anschließend Ihr <code>.sqlite</code>-Backup aus. Eine Bestätigung weist Sie darauf hin, dass der Import alle vorhandenen Daten überschreibt. Nach der Bestätigung werden die Erinnerungen automatisch neu geplant.</p>
+      <p>Öffnen Sie unten auf dem Home-Bildschirm die <strong>Einstellungen</strong>, tippen Sie im Bereich <strong>Daten</strong> auf <strong>Daten importieren</strong> und wählen Sie anschließend Ihr <code>.sqlite</code>-Backup aus. Eine Bestätigung weist Sie darauf hin, dass der Import alle vorhandenen Daten überschreibt. Die Datei wird geprüft, bevor sie etwas ersetzt: ein Backup aus einer neueren App-Version oder eine Datei, die keine HabitsLog-Datenbank ist, wird mit einer Fehlermeldung abgelehnt. Während des Imports wird eine Sicherheitskopie Ihrer aktuellen Daten angelegt und bei einem Fehler zurückgespielt – ein fehlgeschlagener Import hinterlässt also keine halbe Datenbank. Nach der Bestätigung werden die Erinnerungen automatisch neu geplant.</p>
     </details>
 
     <details>
@@ -1194,7 +1194,7 @@
 
     <details>
       <summary>Comment restaurer une sauvegarde ?</summary>
-      <p>Ouvrez les <strong>Réglages</strong> en bas de l'écran d'accueil, touchez <strong>Importer les données</strong> dans la section <strong>Données</strong>, puis sélectionnez votre sauvegarde <code>.sqlite</code>. Une confirmation vous avertira que l'import écrase toutes les données existantes. Après confirmation, les rappels sont replanifiés automatiquement.</p>
+      <p>Ouvrez les <strong>Réglages</strong> en bas de l'écran d'accueil, touchez <strong>Importer les données</strong> dans la section <strong>Données</strong>, puis sélectionnez votre sauvegarde <code>.sqlite</code>. Une confirmation vous avertira que l'import écrase toutes les données existantes. Le fichier est vérifié avant de remplacer quoi que ce soit : une sauvegarde issue d'une version plus récente de l'app, ou qui n'est pas une base de données HabitsLog, est refusée avec une erreur. Pendant l'import, une copie de sécurité de vos données actuelles est conservée et restaurée en cas d'échec : un import raté ne laisse donc pas une base à moitié écrite. Après confirmation, les rappels sont replanifiés automatiquement.</p>
     </details>
 
     <details>
